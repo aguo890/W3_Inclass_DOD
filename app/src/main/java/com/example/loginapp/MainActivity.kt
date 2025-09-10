@@ -61,9 +61,11 @@ class MainActivity : AppCompatActivity() {
             before: Int,
             count: Int
         ) {
-            val inputtedUsername = username.text.toString().trim()
-            val enableButton = inputtedUsername.isNotBlank()
-            loginBtn.isEnabled = enableButton
+            val inputtedUsername = username.text.toString()
+            val inputtedPassword = password.text.toString()
+
+            loginBtn.isEnabled = inputtedUsername.isNotBlank() && inputtedPassword.isNotBlank()
+
         }
     }
 }
